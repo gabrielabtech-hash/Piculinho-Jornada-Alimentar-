@@ -1,0 +1,6 @@
+{
+  "name": "Piculinho",
+  "description": "Aplicativo terapêutico lúdico baseado em ABA e VB-MAPP para guiar mães e crianças autistas de 2 a 10 anos rumo à aceitação gradual livre de pressão.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
